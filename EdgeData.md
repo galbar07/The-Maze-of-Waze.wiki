@@ -1,9 +1,9 @@
-This class is an implementation of edge_data interface, which represents the set of operations applicable on a directional edge(src,dest) in a (directional) weighted graph.
-Each EdgeData has 5 fields: src is the key of the source node of this edge and dest is the key of the destinetion node of this edge. As NodeData, it also has weight, info and tag .
+This class is an implementation of edge_data interface, which represents the set of operations applicable on a directional edge(src,dest) in a (directional) weighted graph.<br />
+Each EdgeData has 5 fields: src is the key of the source node of this edge and dest is the key of the destinetion node of this edge. As NodeData, it also has weight, info and tag .<br />
 All the edges are in a HashMap of edges- the key of it is the key of the node and the value is another HashMap of edges, meaning that each node will contain a value of hash map which is mapped by the source node and the value is the destination node.
 
 **The functions-**
-* **Constructor:**
+* **Constructor:**<br />
 We have one constructor that bulids an edge from a given src key, dest key and weight.
 
 **Getters and setters:**  
