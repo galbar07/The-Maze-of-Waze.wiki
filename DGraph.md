@@ -1,4 +1,4 @@
-This class is an implementation of graph interface, which This represents a directional weighted graph. It has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
+This class is an implementation of graph interface, which This represents a directional weighted graph. It has a road-system or communication network in mind - and should support a large number of nodes (over 100,000). <br />
 Each DGraph has 2 fields: a nodes HashMap and an edges HashMap.
 
 **The functions-**
@@ -29,7 +29,7 @@ If the src or dest dosen't exsit or the weight of the edge is negativ- throws an
 * getE- Return a pointer (shallow copy) for the collection representing all the edges getting out of the given node (all the edges starting (source) at the given node). 
 	 * Note: this method runs in O(1) time.
 * getMc-
-* nodeSize- Returns the number of vertices (nodes) in the graph. /////????????/////
+* nodeSize- Returns the number of vertices (nodes) in the graph. 
 	 * Note: this method should run in O(1) time. 
-* edgesSize-  returns the number of edges (assume directional graph). /////?????/////
+* edgesSize-  returns the number of edges (assume directional graph). 
 	 * Note: this method should run in O(1) time.
