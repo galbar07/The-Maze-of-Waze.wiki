@@ -15,11 +15,12 @@ We have 2 Constructors: a default one and a one that inits a graph_algo from a g
 * init(graph)- Inits this set of algorithms on the parameter - graph.
 * init(String)-  Inits a graph from file
 * save- Saves the graph to a file.
-* isConnected- Returns true if and only if (iff) there is a valid path from EVREY node to each other node. NOTE: assume directional graph - a valid path (a-->b) does NOT imply a valid path (b-->a).
+* isConnected- Returns true if and only if (iff) there is a valid path from EVREY node to each other node. 
+  * NOTE: assume directional graph - a valid path (a-->b) does NOT imply a valid path (b-->a).
 * myNeighbors-  Determines which of the nodes in the graph are connected by an edge, meaning- this node's neighbors and counts them.
 * allWhiteNeighbors- Determines which of this node's neighbors is white, meaning- not been visited, with tag=0
 * colorWhite- Colors all this node's neighbors white, sets tag to 0
-* shortestPathDist- Returns the length of the shortest path between src to dest. If there isn't one-  returns infinity
+* shortestPathDist- Returns the length of the shortest path between src to dest.<br /> If there isn't one-  returns infinity
 * shortestPath- Returns the the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest<br />
 	If there isn't one- returns null.<br />
 	 see: https://en.wikipedia.org/wiki/Shortest_path_problem
