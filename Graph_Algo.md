@@ -24,7 +24,7 @@ We have 2 Constructors: a default one and a one that inits a graph_algo from a g
 * shortestPath- Returns the the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest<br />
 	If there isn't one- returns null.<br />
 	 see: https://en.wikipedia.org/wiki/Shortest_path_problem
-* TSP- Computes a relatively short path which visit each node in the targets List. 
+* TSP- Computes a relatively short path which visit each node in the targets List. <br />
 	 *Note*: this is NOT the classical traveling salesman problem, as you can visit a node more than once, and there is no need to return to source node -  just a simple path going over all nodes in the list. 
 * copy- Returns a deep copy of this graph.
 * serialize
