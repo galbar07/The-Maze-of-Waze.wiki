@@ -23,7 +23,7 @@ If the src or dest doesn't exist or the weight of the edge is negative- throws a
 
 
 **Getters:** 
-* getNode-  Returns the node_data by the node_id. If a node with that node_id dosen't exsit- returns null.
+* getNode-  Returns the node_data by the node_id.<br /> If a node with that node_id dosen't exsit- returns null.
 * getEdge- Returns the data of the edge (src,dest), null if none.
 	 * Note: this method runs in O(1) time.
 * getV-Returns a pointer (shallow copy) for the collection representing all the nodes in the graph. 
