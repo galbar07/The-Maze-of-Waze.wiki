@@ -16,7 +16,9 @@ If a node with that key dosen't exsit- returns null.
 If an edge with these src and dest dosen't exsit- returns null.
 	 * Note: this method runs in O(1) time.
 * connect- 	Connects an edge with weight w between node src to node dest.<br />
-If the src or dest dosen't exsit or the weight of the edge is negativ- throws an excreption. 
+If the src or dest doesn't exist or the weight of the edge is negative- throws an exception. <br />
+        Our algorithm doesn't allow to create an existing edge, meaning an edge with the same src, dest and weight.<br />
+        It also can't update an existing edge's weight in case of given a different weight than the one that has those src and dest.<br />
 	 *  Note: this method runs in O(1) time.
 
 
