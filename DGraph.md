@@ -28,7 +28,7 @@ If the src or dest dosen't exsit or the weight of the edge is negativ- throws an
 	 * Note: this method runs in O(1) time.
 * getE- Return a pointer (shallow copy) for the collection representing all the edges getting out of the given node (all the edges starting (source) at the given node). 
 	 * Note: this method runs in O(1) time.
-* getMc-
+* getMc- Return the Mode Count - for testing changes in the graph.
 * nodeSize- Returns the number of vertices (nodes) in the graph. 
 	 * Note: this method should run in O(1) time. 
 * edgesSize-  returns the number of edges (assume directional graph). 
