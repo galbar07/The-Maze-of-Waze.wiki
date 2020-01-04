@@ -1,6 +1,6 @@
 This class is extending JFrame and implements ActionListener and MouseListener.
 
-In this calss the user can send the garph that he built and can draw him, thu user can run complicated algorithms on his own graph:
+In this class the user can send the garph that he built and can draw him, thu user can run complicated algorithms on his own graph:
 
 Here is the Navbar that you can use:
 
