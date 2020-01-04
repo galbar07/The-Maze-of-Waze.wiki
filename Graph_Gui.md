@@ -12,7 +12,9 @@ You can run algorithms like:
 * Shorthest path 
 * TSP
 ```
-Another thing this class supports is that the user can save you his graph and draw it back without the need to run and connect the dots again.
+2 other things this class supports are:<br />
+The first is that the user can save his graph and draw it back without the need to run, and connect the dots again.<br />.
+The second is that two vertices can be connected through two edges- one from src to dest and one from dest to src.<br /> Each edge has a weight and a cyan point that symbolizes the direction of it, so it's closer to the dest noed.<br /> The edge's weight will be the one that is closer to the cyan poiny.
 You can do it by pressing the navbar we made for you:
 ![Image](https://github.com/galbar07/The-Maze-of-Waze/blob/master/images/Capture5.JPG)   
 
