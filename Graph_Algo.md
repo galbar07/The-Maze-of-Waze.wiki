@@ -25,8 +25,9 @@ We have 2 Constructors: a default one and a one that inits a graph_algo from a g
 	If there isn't one or if the src or dest node doesn't exist- returns null.<br />
         If there the dest node weight is infinity (meaning, it hasn't been visited) or if it is not in the list of nodes that put together the shortest path (the one that is returned) - reutrns null.<br />
 	 see: https://en.wikipedia.org/wiki/Shortest_path_problem
-* TSP- Computes a relatively short path which visit each node in the targets List. <br />
+* TSP- Computes and returns a relatively short path which visit each node in the targets List. <br />
         If the list of relatively short path (the one that is returned) is empty- returns null.<br />
+In our project, when this algorithm is called: the returned list can contain some nodes that weren't on the targets list but are in the graph and reachable. Also, it can go through the same node more than once and dosen't need to go back to the src node. <br />
 	 *Note*: this is NOT the classical traveling salesman problem, as you can visit a node more than once, and there is no need to return to source node -  just a simple path going over all nodes in the list. 
 * copy- Returns a deep copy of this graph.
 * serialize
